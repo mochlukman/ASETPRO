@@ -1,0 +1,7 @@
+D:\CoreNET_SIPD\Bin\CoreNET.Common.Thread.dll
+D:\CoreNET_SIPD\Bin\CoreNET.Common.Thread.pdb
+D:\CoreNET_SIPD\CoreNET.Common.Thread\obj\Debug\CoreNET.Common.Thread.csproj.AssemblyReference.cache
+D:\CoreNET_SIPD\CoreNET.Common.Thread\obj\Debug\CoreNET.Common.Thread.csproj.CoreCompileInputs.cache
+D:\CoreNET_SIPD\CoreNET.Common.Thread\obj\Debug\CoreNET.Common.Thread.csproj.CopyComplete
+D:\CoreNET_SIPD\CoreNET.Common.Thread\obj\Debug\CoreNET.Common.Thread.dll
+D:\CoreNET_SIPD\CoreNET.Common.Thread\obj\Debug\CoreNET.Common.Thread.pdb

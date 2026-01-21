@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{46C0DB41-0FC9-4ED9-977C-67AEC99EDE8D}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Usadi.Valid49.BO</RootNamespace>
+    <AssemblyName>Usadi.Valid49.Aset.Sys</AssemblyName>
+    <TargetFrameworkVersion>v3.5</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>..\Hasil_Build\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Ext.Net">
+      <HintPath>..\bin\Ext.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Ext.Net.Utilities">
+      <HintPath>..\bin\Ext.Net.Utilities.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net">
+      <HintPath>..\..\Bin\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Base\BaseDataControlAsetSys.cs" />
+    <Compile Include="Base\ConstantTablesAsetSys.cs" />
+    <Compile Include="BO\Ss01appmenuAset.cs" />
+    <Compile Include="BO\Ss01appmenuAsetGroup.cs" />
+    <Compile Include="BO\Ss10userLoginAset.cs" />
+    <Compile Include="BO\Webuser.cs" />
+    <Compile Include="BO\Webgroup.cs" />
+    <Compile Include="BO\WebuserLookup.cs" />
+    <Compile Include="BO\Webuserskpd.cs" />
+    <Compile Include="BO\WebuserskpdLookup.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="XML\Webuser.xml" />
+    <EmbeddedResource Include="XML\Webgroup.xml" />
+    <EmbeddedResource Include="XML\Webuserskpd.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CoreNET.Common.Data\CoreNET.Common.Data.csproj">
+      <Project>{fa4f5b18-0024-4c1d-bfc9-305575dfcdb2}</Project>
+      <Name>CoreNET.Common.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreNET.Common.Ext\CoreNET.Common.Ext.csproj">
+      <Project>{03a94c4e-0b23-4353-a340-7006f9ebee01}</Project>
+      <Name>CoreNET.Common.Ext</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreNET.Common.Lib\CoreNET.Common.Lib.csproj">
+      <Project>{13de9ac0-b86e-4b68-aa27-39f102c2bb9d}</Project>
+      <Name>CoreNET.Common.Lib</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreNET.Common.Sys\CoreNET.Common.Sys.csproj">
+      <Project>{97ee96da-4af7-46f4-b077-5fe3b73a4bdf}</Project>
+      <Name>CoreNET.Common.Sys</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CoreNET.Common.UI\CoreNET.Common.UI.csproj">
+      <Project>{9f8a2f4f-29fc-4777-95fd-e4323cd54c06}</Project>
+      <Name>CoreNET.Common.UI</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Usadi.Valid49.Aset.DM\Usadi.Valid49.Aset.DM.csproj">
+      <Project>{19c88dec-8b1c-4927-a37d-171833734797}</Project>
+      <Name>Usadi.Valid49.Aset.DM</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

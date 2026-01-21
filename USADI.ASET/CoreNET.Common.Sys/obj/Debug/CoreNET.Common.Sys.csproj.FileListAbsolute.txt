@@ -1,0 +1,7 @@
+E:\Bin\CoreNET.Common.Sys.dll
+E:\Bin\CoreNET.Common.Sys.pdb
+E:\Project\NewASET\ASET_APRO\USADI.ASET\CoreNET.Common.Sys\obj\Debug\CoreNET.Common.Sys.csprojAssemblyReference.cache
+E:\Project\NewASET\ASET_APRO\USADI.ASET\CoreNET.Common.Sys\obj\Debug\CoreNET.Common.Sys.csproj.CoreCompileInputs.cache
+E:\Project\NewASET\ASET_APRO\USADI.ASET\CoreNET.Common.Sys\obj\Debug\CoreNET.Common.Sys.csproj.CopyComplete
+E:\Project\NewASET\ASET_APRO\USADI.ASET\CoreNET.Common.Sys\obj\Debug\CoreNET.Common.Sys.dll
+E:\Project\NewASET\ASET_APRO\USADI.ASET\CoreNET.Common.Sys\obj\Debug\CoreNET.Common.Sys.pdb
